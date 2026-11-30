@@ -9,6 +9,7 @@ spec:
 
   sourceRepos:
     - https://github.com/bde-dev/private-cluster.git
+    - https://github.com/bde-dev/*
 
   destinations:
     - namespace: "argocd"
