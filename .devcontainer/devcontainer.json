@@ -4,6 +4,6 @@
     "context": "..",
     "dockerfile": "Dockerfile"
   },
-  "runArgs": ["--memory=6g", "--memory-swap=6g"],
+  "runArgs": ["--memory=512m", "--memory-swap=512m"],
   "postCreateCommand": "scripts/setup"
 }
